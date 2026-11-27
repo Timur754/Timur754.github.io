@@ -132,44 +132,61 @@ fieldset {
     text-align: left;
 }
 
-/* Color de fondo Datos Personales */
-.datos-personales {
-    background-color: rgb(185, 185, 185);
-}
-
-/* Color de fondo Forma de Acceso */
-.forma-acceso {
-    background-color: rgb(240, 194, 158);
-}
-
-/* Color de fondo Documentos Adjuntados */
-.documentos {
-    background-color: rgb(182, 126, 126);
-}
-
-/* Color de fondo de la leyenda */
+/* Leyenda con fondo blanco */
 legend {
     background-color: rgb(255, 255, 255);
 }
 
-/* Color de fondo Datos personales del club, ancho y sombra (esquinas rectas) */
+/* Datos Personales: color gris, ancho y centrado */
+.datos-personales {
+    background-color: rgb(185, 185, 185);
+    width: 70%;
+    margin: 0 auto 10px auto;
+    padding: 10px;
+}
+
+/* Forma de Acceso: color naranja claro, ancho y centrado */
+.forma-acceso {
+    background-color: rgb(240, 194, 158);
+    width: 70%;
+    margin: 0 auto 10px auto;
+    padding: 10px;
+}
+
+/* Documentos Adjuntados: color rosa oscuro, ancho y centrado */
+.documentos {
+    background-color: rgb(182, 126, 126);
+    width: 70%;
+    margin: 0 auto 10px auto;
+    padding: 10px;
+}
+
+/* Datos personales del club: color, ancho, esquinas redondeadas y sombra */
 .club-datos {
     background-color: rgb(196, 152, 76);
     width: 80%;
     margin: 0 auto 20px auto;
     padding: 20px;
     border: none;
+    border-radius: 40px 0 40px 0;
     box-shadow: 0 8px 10px rgb(240, 190, 90);
 }
 
-/* Color de fondo Otra información del club, ancho y sombra (esquinas rectas) */
+/* Otra información del club: color, ancho, esquinas redondeadas y sombra */
 .club-info {
     background-color: rgb(248, 190, 92);
     width: 80%;
     margin: 0 auto 20px auto;
     padding: 20px;
     border: none;
+    border-radius: 40px 0 40px 0;
     box-shadow: 0 8px 10px rgb(190, 140, 60);
+}
+
+/* Leyenda del club a la derecha */
+.club-datos legend,
+.club-info legend {
+    text-align: right;
 }
 
 /* Botones del club ovalados y marrones */
