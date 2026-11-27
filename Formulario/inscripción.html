@@ -6,6 +6,7 @@
 <meta name="description" content="Formularios de inscripción y del club de informática" />
 <meta name="keywords" content="formularios, inscripción, club" />
 <title>Formularios</title>
+<link rel="stylesheet" href="../css/styles.css" />
 </head>
 <body>
 <header>
@@ -13,14 +14,13 @@
 </header>
 <nav>
 <a href="../index.html">Volver al menú principal</a>
-<br>
-<a href="index.html">ÍNDICE</a>
+<a href="index.html">Índice</a>
 </nav>
 <main>
 
     <h2>HOJA DE INSCRIPCIÓN EN LOS CICLOS FORMATIVOS DE GRADO SUPERIOR</h2>
     <form>
-        <fieldset>
+        <fieldset class="datos-personales">
             <legend>Datos Personales</legend>
             Nombre: <input type="text" name="nombre" /><br />
             Apellidos: <input type="text" name="apellidos" /><br />
@@ -37,7 +37,7 @@
             Código Postal: <input type="text" name="cp" />
         </fieldset>
 
-        <fieldset>
+        <fieldset class="forma-acceso">
             <legend>Forma de Acceso</legend>
             <input type="radio" name="acceso" value="directo" /> Directo<br />
             <input type="radio" name="acceso" value="bachillerato" /> Bachillerato Log Modalidad <input type="text" name="modalidad" /><br />
@@ -48,7 +48,7 @@
             <input type="radio" name="acceso" value="libre" /> Prueba Libre
         </fieldset>
 
-        <fieldset>
+        <fieldset class="documentos">
             <legend>Documentos Adjuntados</legend>
             <input type="checkbox" name="docs" value="dni" /> Fotocopia DNI
             <input type="checkbox" name="docs" value="certificado" /> Certificado Académico<br />
@@ -58,7 +58,6 @@
         <button type="submit">Enviar Solicitud</button>
         <button type="reset">Limpiar datos</button>
     </form>
-
 
 </main>
 <footer>
