@@ -6,6 +6,7 @@
 <meta name="description" content="Formularios de inscripción y del club de informática" />
 <meta name="keywords" content="formularios, inscripción, club" />
 <title>Formularios</title>
+<link rel="stylesheet" href="../css/styles.css" />
 </head>
 <body>
 <header>
@@ -13,13 +14,12 @@
 </header>
 <nav>
 <a href="../index.html">Volver al menú principal</a>
-<br>
-<a href="index.html">ÍNDICE</a>
+<a href="index.html">Índice</a>
 </nav>
 <main>
     <h2>Cuestionario del club "Amigos de la informática"</h2>
     <form>
-        <fieldset>
+        <fieldset class="club-datos">
             <legend>Datos personales</legend>
             Nombre: <input type="text" name="nombre" /><br />
             Domicilio: <input type="text" name="domicilio" placeholder="calle, número y localidad" /><br />
@@ -42,7 +42,7 @@
             <input type="radio" name="sexo" value="mujer" /> Mujer
         </fieldset>
 
-        <fieldset>
+        <fieldset class="club-info">
             <legend>Otra información de interés</legend>
             Componentes electrónicos con los que trabajas:
             <select name="componentes" multiple="multiple" size="4">
@@ -64,8 +64,8 @@
             </datalist>
         </fieldset>
 
-        <button type="submit">Enviar</button>
-        <button type="reset">Cancelar</button>
+        <button type="submit" class="boton-club">Enviar</button>
+        <button type="reset" class="boton-club">Cancelar</button>
     </form>
 
 </main>
