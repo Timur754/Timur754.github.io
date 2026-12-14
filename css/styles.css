@@ -5,8 +5,9 @@
     box-sizing: border-box;
 }
 
-/* Fondo de la página */
-body{
+/* Fondo de la página y fuente de Google Fonts */
+body {
+    font-family: "Poppins", sans-serif;
     background-color: rgb(190, 227, 236);
     display: flex;
     flex-direction: column;
@@ -24,7 +25,7 @@ body{
 /* Header y footer */
 .bloque {
     text-align: center;
-    padding: 10px;
+    padding: 0.6em;
     background-color: rgb(110, 173, 224);
 }
 
@@ -33,38 +34,62 @@ header {
     text-align: center;
 }
 
+/* Títulos en color hexadecimal */
+h1,
+h2 {
+    color: #2c3e50;
+}
+
 /* Menú */
-nav{
+nav {
     text-align: center;
-    padding: 10px;
+    padding: 0.6em;
     background-color: rgb(126, 154, 190);
 }
 
-/* Enlaces del menú */
+/* Enlaces del menú sin subrayado */
 nav a {
-    color: rgb(255, 255, 255);
+    color: #ffffff;
     font-weight: bold;
-    font-size: 16px;
+    font-size: 1rem;
     text-decoration: none;
-    margin: 0 8px;
+    margin: 0 0.5em;
 }
 
-/* Tarjeta central */
+/* Tarjeta central con padding, border y margin */
 main {
     width: 90%;
-    margin: 20px auto;
-    padding: 20px;
+    margin: 1.25rem auto;
+    padding: 1.25rem;
+    border: 0.15rem solid #6e8fb5;
     text-align: center;
     background-color: rgb(255, 255, 255);
 }
 
 /* Footer abajo */
-footer{
+footer {
     margin-top: auto;
 }
 
+/* Listas no ordenadas con cuadrado */
+ul {
+    list-style-type: square;
+}
+
+/* Listas centradas con el texto a la izquierda */
+ul,
+ol {
+    display: inline-block;
+    text-align: left;
+}
+
+/* Icono de Google Fonts alineado con el texto */
+.material-icons {
+    vertical-align: middle;
+}
+
 /* Borde de la tabla y centrada */
-.horario{
+.horario {
     border: 2px solid rgb(120, 60, 90);
     margin: 0 auto;
 }
@@ -72,7 +97,7 @@ footer{
 /* Celdas centradas */
 .horario th,
 .horario td {
-    padding: 10px 6px;
+    padding: 0.6em 0.4em;
     text-align: center;
 }
 
@@ -93,38 +118,66 @@ footer{
 }
 
 /* Color AW */
-.aw { 
-    background-color: rgb(238, 160, 224); 
+.aw {
+    background-color: rgb(238, 160, 224);
 }
 
 /* Color ODWP */
-.odwp { 
-    background-color: oklch(80% 0.11 55); 
+.odwp {
+    background-color: oklch(80% 0.11 55);
 }
 
 /* Color SI */
-.si { 
-    background-color: oklch(90% 0.12 95); 
+.si {
+    background-color: oklch(90% 0.12 95);
 }
 
 /* Color SER */
-.ser { 
-    background-color: rgb(185, 165, 235); 
+.ser {
+    background-color: rgb(185, 165, 235);
 }
 
 /* Color Inglés */
-.ingles { 
-    background-color: oklch(85% 0.14 135); 
+.ingles {
+    background-color: oklch(85% 0.14 135);
 }
 
 /* Color PI */
-.pi { 
-    background-color: rgb(140, 195, 235); 
+.pi {
+    background-color: rgb(140, 195, 235);
 }
 
 /* Color IPE II */
-.ipe2 { 
-    background-color: oklch(78% 0.10 25); 
+.ipe2 {
+    background-color: oklch(78% 0.10 25);
+}
+
+/* Tabla del horario del restaurante centrada */
+.horario-restaurante {
+    margin: 1em auto;
+    border-collapse: collapse;
+}
+
+/* Celdas de la tabla del restaurante */
+.horario-restaurante th,
+.horario-restaurante td {
+    padding: 0.6em 1em;
+    border: 1px solid #999999;
+}
+
+/* Filas impares del horario del restaurante */
+.horario-restaurante tbody tr:nth-child(odd) {
+    background-color: #f2f2f2;
+}
+
+/* Filas pares del horario del restaurante */
+.horario-restaurante tbody tr:nth-child(even) {
+    background-color: rgb(210, 225, 240);
+}
+
+/* Efecto hover en las filas del horario del restaurante */
+.horario-restaurante tbody tr:hover {
+    background-color: oklch(88% 0.10 95);
 }
 
 /* Todos los fieldset alineados a la izquierda */
