@@ -6,10 +6,13 @@
   <meta name="description" content="Horario semanal del restaurante">
   <meta name="keywords" content="restaurante, horario, Córdoba">
   <title>Horario</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 <body>
   <header>
-    <h1>Horario</h1>
+    <h1><span class="material-icons">schedule</span> Horario</h1>
   </header>
   <nav>
     <a href="index.html">ÍNDICE</a> |
@@ -19,58 +22,57 @@
     <a href="formulario_contacto.html">CONTACTO</a> |
   </nav>
   <main>
-    <table border="1" cellpadding="8" style="border-collapse: collapse;">
-        <caption>Horario semanal del restaurante</caption>
-        <thead>
-            <tr>
-                <th>Día</th>
-                <th>Mañana</th>
-                <th>Tarde</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Lunes</td>
-                <td colspan="2">Cerrado · Descanso del personal</td>
-            </tr>
-            <tr>
-                <td>Martes</td>
-                <td>12:00-16:00</td>
-                <td>20:00-23:30</td>
-            </tr>
-            <tr>
-                <td>Miercoles</td>
-                <td>12:00-16:00</td>
-                <td>20:00-23:30</td>
-            </tr>
-            <tr>
-                <td>Jueves</td>
-                <td>12:00-16:00</td>
-                <td>20:00-23:30</td>
-            </tr>
-            <tr>
-                <td>Viernes</td>
-                <td>12:00-16:00</td>
-                <td>20:00-00:00</td>
-            </tr>
-            <tr>
-              <td>Sábado</td>
-              <td>12:00-16:30</td>
-              <td>20:00-00:00</td>
-            </tr>
-            <tr>
-              <td>Domingo</td>
-              <td>12:00-16:30</td>
-              <td>Cerrado</td>
-            </tr>
-        </tbody>
-        <tfoot>
-            <tr>
-              <td colspan="3">La cocina cierra 30 minutos antes. Festivos: horario variable.В</td>
-            </tr>
-        </tfoot>
+    <table class="horario-restaurante">
+      <caption>Horario semanal del restaurante</caption>
+      <thead>
+        <tr>
+          <th>Día</th>
+          <th>Mañana</th>
+          <th>Tarde</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Lunes</td>
+          <td colspan="2">Cerrado · Descanso del personal</td>
+        </tr>
+        <tr>
+          <td>Martes</td>
+          <td>12:00-16:00</td>
+          <td>20:00-23:30</td>
+        </tr>
+        <tr>
+          <td>Miércoles</td>
+          <td>12:00-16:00</td>
+          <td>20:00-23:30</td>
+        </tr>
+        <tr>
+          <td>Jueves</td>
+          <td>12:00-16:00</td>
+          <td>20:00-23:30</td>
+        </tr>
+        <tr>
+          <td>Viernes</td>
+          <td>12:00-16:00</td>
+          <td>20:00-00:00</td>
+        </tr>
+        <tr>
+          <td>Sábado</td>
+          <td>12:00-16:30</td>
+          <td>20:00-00:00</td>
+        </tr>
+        <tr>
+          <td>Domingo</td>
+          <td>12:00-16:30</td>
+          <td>Cerrado</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3">La cocina cierra 30 minutos antes. Festivos: horario variable.</td>
+        </tr>
+      </tfoot>
     </table>
-
   </main>
   <footer>
     <p>© 2026 Restaurante · Córdoba, España · Tel. 957 000 000</p>
